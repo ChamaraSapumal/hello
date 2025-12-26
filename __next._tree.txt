@@ -1,0 +1,7 @@
+:HL["/hello/_next/static/chunks/961b2c92b93ed4e2.css","style"]
+:HL["/hello/_next/static/chunks/f2ea603380ca765d.css","style"]
+:HL["/hello/_next/static/media/2a65768255d6b625-s.p.d19752fb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hello/_next/static/media/797e433ab948586e-s.p.dbea232f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hello/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/hello/professional-portrait-headshot-of-person-in-busine.jpg","image"]
+0:{"buildId":"V7v3cA6H5QaSLwcsmfdFm","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
